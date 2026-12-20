@@ -1,0 +1,1 @@
+kruskal.test(V2_K$GröAb.~V2_K$Bth.)

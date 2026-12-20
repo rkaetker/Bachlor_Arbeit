@@ -1,0 +1,12 @@
+library(ggplot2)
+library(gridExtra)
+library(grid, lib.loc = "/usr/lib/R/library")
+setwd("~/Schreibtisch")
+AA <- read.csv2("AA.csv")
+AA_K <- subset(AA, GfA. == 0)
+V1 <- read.csv2("Versuch1.csv")
+V1_K <- subset(V1, GfA. == 0)
+V2 <- read.csv2("Versuch2.csv")
+V2_K <- subset(V2, GfA. == 0)
+V2_K_BthSp. <- subset(V2_K, V2_K$BthSp. > 0)
+
